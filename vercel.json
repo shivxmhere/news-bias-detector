@@ -1,10 +1,11 @@
 {
   "version": 2,
   "name": "newsbias-day7-iitpatna",
-  "builds": [
-    { "src": "index.html", "use": "@vercel/static" }
-  ],
   "routes": [
+    {
+      "src": "/(.*\\.(js|css|ico|png|jpg|svg|woff2?|ttf))$",
+      "dest": "/$1"
+    },
     { "src": "/(.*)", "dest": "/index.html" }
   ]
 }
